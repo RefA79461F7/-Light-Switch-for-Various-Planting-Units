@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Light switch for Various planting units</name>
+	<author>奥克塔维斯、ChatGPT-6.1</author>
+	<packageId>jerry.buttonpractice</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>为种植设备添加独立照明开关，支持保存各设备的开关状态。</description>
+</ModMetaData>
